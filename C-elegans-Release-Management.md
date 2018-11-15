@@ -6,3 +6,7 @@
    1. Remember, there can be multiple definitions for two reasons:
       1. You created an new EQ in a tsv and did not delete it from the wbphenotype_eq_noedit.owl file (likely reason)
       1. An EQ for the same IRI is defined in multiple patterns (say WBP_001 is in abnormal.tsv and abnormalMorphology.tsv) <- that would be a bug and needs to be remedied.
+1. Create new branch.
+1. Create new commit, but make sure you only include release related stuff in there (top level directory .owl and .obo files, imports in various sub-directories mostly).
+1. Go to GitHub and create pull request, ask for reviews
+1. Merge when Travis completes and reviewers happy
